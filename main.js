@@ -90,7 +90,7 @@ function makeRandomPoints(n) {
   return pts;
 }
 
-// Concave set: hull should “bridge” the dent (easy visual proof)
+// Concave set: hull should “bridge” the dent 
 function makeConcavePoints() {
   return [
     { x: 120, y: 120 },
