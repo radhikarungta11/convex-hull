@@ -1,0 +1,29 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <title>OpenCV.js Convex Hull Demo</title>
+    <style>
+      body { font-family: Arial; padding: 16px; }
+      canvas { border: 1px solid #ccc; }
+      button { margin-right: 8px; }
+    </style>
+  </head>
+  <body>
+    <h2>Convex Hull Demo (OpenCV.js)</h2>
+
+    <div>
+      <button id="btnRandom">Random Points</button>
+      <button id="btnConcave">Concave Shape</button>
+      <button id="btnClear">Clear</button>
+    </div>
+
+    <p>Green = points, Red = convex hull</p>
+
+    <canvas id="canvas" width="700" height="450"></canvas>
+
+    <!-- Load OpenCV.js -->
+    <script async src="https://docs.opencv.org/4.x/opencv.js" onload="onOpenCvReady();"></script>
+    <script src="./main.js"></script>
+  </body>
+</html>
